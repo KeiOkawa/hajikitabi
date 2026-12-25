@@ -925,7 +925,7 @@ function draw(dt){
  for(const p of pops){g.globalAlpha=clamp(p.t*3,0,1);txt(p.txt,p.x,p.y-(.8-p.t)*50,'700 23px "Kaisei Decol",serif')}g.globalAlpha=1;
  for(const z of zaps){const a=pr(...z.a),b=pr(...z.b);g.globalAlpha=z.t/.3;for(const [c,w] of [['#ffb52e',9],['#fffbe0',4]]){g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(a[0],a[1]);for(let i=1;i<6;i++)g.lineTo(a[0]+(b[0]-a[0])*i/6+(i%2?9:-9),a[1]+(b[1]-a[1])*i/6+(i%2?-7:7));g.lineTo(b[0],b[1]);g.stroke()}g.globalAlpha=1}
  if(shield>0&&mode==='play'){const p=pr(0,0,0);g.strokeStyle='#ff8f7a';g.lineWidth=5;g.setLineDash([12,9]);g.beginPath();g.ellipse(p[0],p[1],.85*p[2],.22*p[2],0,0,TAU);g.stroke();g.setLineDash([])}
- if(mode==='play'&&threw<2&&si===0){const u=calm?.6:now%1.3/1.3,x=W*.5+Math.min(W*.3,170),y=H*.84-u*H*.2;g.globalAlpha=1-u*.6;g.strokeStyle='#fff';g.lineWidth=8;g.beginPath();g.moveTo(x,H*.84);g.lineTo(x,y);g.stroke();g.fillStyle='#fff';g.beginPath();g.arc(x,y,18,0,TAU);g.fill();g.globalAlpha=1;txt('上にはじく',x,H*.84+36,'800 18px "M PLUS Rounded 1c",sans-serif')}
+ if(mode==='play'&&threw<2&&si===0){const u=calm?.6:now%1.3/1.3,x=W*.5+Math.min(W*.3,170),y=H*.84-u*H*.2;g.globalAlpha=1-u*.6;g.strokeStyle='#fff';g.lineWidth=8;g.beginPath();g.moveTo(x,H*.84);g.lineTo(x,y);g.stroke();g.fillStyle='#fff';g.beginPath();g.arc(x,y,18,0,TAU);g.fill();g.globalAlpha=1;txt('うえに はじく',x,H*.84+36,'800 18px "M PLUS Rounded 1c",sans-serif')}
 }
 /* 重い端末では、画面のきめを自動で下げる */
 let last=0,slow=0,cnt=0,lite=false;   // lite: それでも重いときは草と影を減らす
